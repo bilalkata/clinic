@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx/17.0.2" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="ma.enset.clinic.controllers.ConsultationController"
+      spacing="10" alignment="CENTER">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Ajouter une consultation" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+    <HBox spacing="10">
+        <Label text="Patient:"/>
+        <ComboBox fx:id="patientComboBox" prefWidth="200"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Label text="Médecin:"/>
+        <ComboBox fx:id="medecinComboBox" prefWidth="200"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Label text="Date:"/>
+        <DatePicker fx:id="datePicker"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Label text="Remarque:"/>
+        <TextField fx:id="remarqueField" prefWidth="200"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Button text="Ajouter" onAction="#addConsultation"/>
+        <Button text="Supprimer" onAction="#deleteConsultation"/>
+        <Button text="Retour" onAction="#backToMenu"/>
+    </HBox>
+
+    <ListView fx:id="consultationsList" prefHeight="200" prefWidth="400"/>
+
+</VBox>

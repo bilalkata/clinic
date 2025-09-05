@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" alignment="CENTER"
+      xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="ma.enset.clinic.controllers.PatientController"
+      stylesheets="@style.css">
+
+    <Label text="Gestion des Patients" styleClass="subtitle"/>
+
+    <HBox spacing="10">
+        <TextField fx:id="nameField" promptText="Nom"/>
+        <TextField fx:id="ageField" promptText="Âge"/>
+        <Button text="Ajouter" onAction="#addPatient"/>
+    </HBox>
+
+    <ListView fx:id="patients" prefWidth="400" prefHeight="200"/>
+    <Button text="Supprimer" onAction="#deletePatient"/>
+    <Button text="Retour" onAction="#backToMenu"/>
+</VBox>

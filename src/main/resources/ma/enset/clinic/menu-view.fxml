@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="15" alignment="CENTER"
+      xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="ma.enset.clinic.controllers.MenuController"
+      stylesheets="@style.css">
+
+    <Label text="Gestion des Consultations" styleClass="title"/>
+
+    <Button text="Gérer les Patients" onAction="#openPatients"/>
+    <Button text="Gérer les Médecins" onAction="#openMedecins"/>
+    <Button text="Gérer les Consultations" onAction="#openConsultations"/>
+</VBox>
